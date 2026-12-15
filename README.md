@@ -2,30 +2,26 @@
 
 Conference Rooms and Webex Calling trial wizard. No Jira or Salesforce.
 
-## GitHub Pages (no Node on your laptop)
+## GitHub Pages
 
-1. Push this repo to GitHub.
-2. **Settings → Pages → Source: GitHub Actions**.
-3. The workflow `.github/workflows/pages.yml` builds `out/` on GitHub (Node 20 on the runner) and publishes it.
+Expected URL: https://wxccsmb.github.io/TrialSetup/
 
-That is the path that works for `https://USER.github.io/REPO/`.
+This export is built with `basePath=/TrialSetup`. Root `.nojekyll` lets GitHub publish the `_next` folder.
 
-## GitHub Pages without Actions
+**Deploy from a branch (what is on now):** Settings → Pages → Deploy from a branch → `main` → `/` (repo root). `index.html` at the root is the portal.
 
-1. **Settings → Pages → Deploy from a branch**.
-2. Branch: `main`. Folder: `/docs`.
-3. Use this only when the site is at the domain root (`https://USER.github.io/`). Project sites need the Actions workflow so `/REPO/` asset paths work.
+**GitHub Actions (optional):** Settings → Pages → Source: GitHub Actions. Workflow `.github/workflows/pages.yml` rebuilds `out/` on the runner.
 
-`docs/index.html` is the prebuilt home page. `docs/.nojekyll` keeps the `_next` folder.
+Folder `/docs` also holds a copy of the same export.
 
-## Laptop — unzip and open (no npm)
+## Laptop
+
+Use Node 20.2+, not the static `docs/` folder (those files expect `/TrialSetup/` asset paths):
 
 ```bash
-cd docs
-python3 -m http.server 3000
+npm install
+npm run dev
 ```
-
-Open http://localhost:3000. Do not double-click `index.html` (the Next export needs http).
 
 ## Laptop — Node 20.2+
 

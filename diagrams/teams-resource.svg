@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Teams Rooms resource account</title>
+  <desc id="d">Room mailbox with a Teams Rooms license assigned.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Microsoft 365 · resource account</text>
+  <rect x="80" y="100" width="640" height="260" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="112" y="148" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">UPN</text>
+  <text x="112" y="180" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">boardroom-a@acme.example</text>
+  <rect x="112" y="212" width="200" height="40" rx="10" fill="#EEF2F6"/>
+  <text x="212" y="237" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="14">Room mailbox</text>
+  <rect x="328" y="212" width="220" height="40" rx="10" fill="#D9F2E4"/>
+  <text x="438" y="237" text-anchor="middle" fill="#1B6E45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Teams Rooms Pro</text>
+  <text x="112" y="292" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Use a kiosk-safe auth method. A console cannot complete phone MFA.</text>
+  <text x="112" y="320" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Name the account after the physical room.</text>
+</svg>

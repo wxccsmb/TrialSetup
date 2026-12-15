@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Webex Calling first-time location</title>
+  <desc id="d">Default location with country, address, and a main number.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">First Time Setup Wizard</text>
+  <rect x="70" y="96" width="200" height="250" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="170" y="150" text-anchor="middle" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">1</text>
+  <text x="170" y="180" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Country</text>
+  <text x="170" y="208" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">Data center mapping</text>
+  <rect x="300" y="96" width="200" height="250" rx="16" fill="#fff" stroke="#0B6E6D" stroke-width="2"/>
+  <text x="400" y="150" text-anchor="middle" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">2</text>
+  <text x="400" y="180" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Location</text>
+  <text x="400" y="208" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">Austin HQ</text>
+  <text x="400" y="232" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">Time zone · language</text>
+  <rect x="530" y="96" width="200" height="250" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="630" y="150" text-anchor="middle" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">3</text>
+  <text x="630" y="180" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Main number</text>
+  <text x="630" y="208" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">Required before phones</text>
+</svg>

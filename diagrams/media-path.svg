@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Media path for audio and video</title>
+  <desc id="d">SRTP media should flow UDP from the room to the cloud, not hairpin through guest Wi-Fi.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Media path · UDP first</text>
+  <rect x="48" y="92" width="704" height="140" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="80" y="132" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">PREFERRED</text>
+  <text x="80" y="164" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Room VLAN → firewall → Webex / Teams media</text>
+  <text x="80" y="196" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">SRTP over UDP 5004 / 9000 (Webex) or Teams media relays</text>
+  <rect x="48" y="252" width="704" height="140" rx="16" fill="#fff" stroke="#E2C48A"/>
+  <text x="80" y="292" fill="#8A5A12" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">AVOID</text>
+  <text x="80" y="324" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Guest Wi-Fi isolation or forced TCP fallback</text>
+  <text x="80" y="356" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Looks registered. One-way audio. Blurry video.</text>
+</svg>

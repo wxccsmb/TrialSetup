@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Assign a phone number to the room</title>
+  <desc id="d">Location, DID, and extension mapped to the workspace.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Number assignment</text>
+  <rect x="80" y="100" width="640" height="260" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="112" y="148" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">LOCATION</text>
+  <text x="112" y="176" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">Austin HQ</text>
+  <line x1="112" y1="200" x2="688" y2="200" stroke="#D5DEE7"/>
+  <text x="112" y="240" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">DID</text>
+  <text x="112" y="272" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">+1 512 555 0142</text>
+  <text x="520" y="240" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">EXTENSION</text>
+  <text x="520" y="272" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">142</text>
+  <text x="112" y="320" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Add numbers under Calling → Numbers if the location list is empty.</text>
+</svg>

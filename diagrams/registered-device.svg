@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Registered room showing online in Control Hub</title>
+  <desc id="d">Workspace online, room name on the touch panel, test call ready.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Registration check</text>
+  <rect x="48" y="88" width="340" height="280" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="72" y="128" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">CONTROL HUB</text>
+  <text x="72" y="164" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">Boardroom A</text>
+  <rect x="72" y="184" width="88" height="28" rx="14" fill="#D9F2E4"/>
+  <text x="116" y="203" text-anchor="middle" fill="#1B6E45" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Online</text>
+  <text x="72" y="244" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Room Kit Pro · RoomOS</text>
+  <text x="72" y="272" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Last seen: just now</text>
+  <rect x="412" y="88" width="340" height="280" rx="16" fill="#0B1F33"/>
+  <text x="582" y="140" text-anchor="middle" fill="#9BB0C3" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">TOUCH PANEL</text>
+  <text x="582" y="184" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Boardroom A</text>
+  <rect x="472" y="220" width="220" height="56" rx="28" fill="#0B6E6D"/>
+  <text x="582" y="254" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Call</text>
+  <text x="582" y="318" text-anchor="middle" fill="#C9D6E2" font-family="Segoe UI, sans-serif" font-size="13">Camera, mics, display ready</text>
+</svg>

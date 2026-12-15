@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">16-digit activation code on a Room Kit</title>
+  <desc id="d">Enter the Control Hub activation code on the device setup wizard.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Device setup wizard</text>
+  <rect x="90" y="84" width="620" height="300" rx="18" fill="#0B1F33"/>
+  <text x="400" y="140" text-anchor="middle" fill="#9BB0C3" font-family="Segoe UI, sans-serif" font-size="14">CISCO WEBEX</text>
+  <text x="400" y="178" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Enter activation code</text>
+  <g font-family="ui-monospace, monospace" font-size="22" font-weight="700" fill="#fff">
+    <rect x="150" y="210" width="58" height="48" rx="8" fill="#148A96"/>
+    <text x="179" y="242" text-anchor="middle">4</text>
+    <rect x="218" y="210" width="58" height="48" rx="8" fill="#148A96"/>
+    <text x="247" y="242" text-anchor="middle">8</text>
+    <rect x="286" y="210" width="58" height="48" rx="8" fill="#148A96"/>
+    <text x="315" y="242" text-anchor="middle">1</text>
+    <rect x="354" y="210" width="58" height="48" rx="8" fill="#148A96"/>
+    <text x="383" y="242" text-anchor="middle">2</text>
+    <rect x="422" y="210" width="58" height="48" rx="8" fill="#0B6E6D"/>
+    <text x="451" y="242" text-anchor="middle">·</text>
+    <rect x="490" y="210" width="58" height="48" rx="8" fill="#0B6E6D"/>
+    <text x="519" y="242" text-anchor="middle">·</text>
+    <rect x="558" y="210" width="58" height="48" rx="8" fill="#0B6E6D"/>
+    <text x="587" y="242" text-anchor="middle">·</text>
+  </g>
+  <text x="400" y="300" text-anchor="middle" fill="#C9D6E2" font-family="Segoe UI, sans-serif" font-size="14">Room device codes expire in 7 days. Do not reuse across rooms.</text>
+  <rect x="330" y="320" width="140" height="36" rx="8" fill="#0B6E6D"/>
+  <text x="400" y="343" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Continue</text>
+</svg>
