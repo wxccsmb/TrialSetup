@@ -5,10 +5,16 @@ stage: network-prep
 title: Open Webex Calling ports
 order: 1
 image: /diagrams/network-ports.svg
-reference: https://help.webex.com/en-us/article/WBX000028782
-referenceLabel: Webex network requirements
+reference: https://help.webex.com/en-us/article/b2exve
+referenceLabel: Port reference for Webex Calling
 ---
 
-Webex Calling needs the same outbound **TCP 443** plus Calling media ports documented for your region.
+Open these **outbound** ports on the VLAN where trial phones and the Webex App sit. Do this before you plug in a phone or sign in to the app.
 
-Phones and Room devices on this trial must reach the Calling cloud. Do not hairpin them through a VPN concentrator.
+- **TCP 443** — Control Hub, sign-in, and device registration
+- **UDP 5004** — Calling media
+- **UDP 9000** — Calling media
+- **UDP 8500–8699** — Webex App media
+- **UDP 19560–65535** — Calling media to the cloud
+
+You do not need inbound ports. Do not send trial phones through a VPN. They need a direct path to the internet.
