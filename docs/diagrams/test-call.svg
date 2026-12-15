@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Place a test call from the room</title>
+  <desc id="d">Two-way audio between the room device and a far-end number.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Test call</text>
+  <circle cx="220" cy="210" r="88" fill="#0B1F33"/>
+  <text x="220" y="204" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Boardroom A</text>
+  <text x="220" y="228" text-anchor="middle" fill="#9BB0C3" font-family="Segoe UI, sans-serif" font-size="13">Room Kit Pro</text>
+  <circle cx="580" cy="210" r="88" fill="#0B6E6D"/>
+  <text x="580" y="204" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Far end</text>
+  <text x="580" y="228" text-anchor="middle" fill="#D5F0EF" font-family="Segoe UI, sans-serif" font-size="13">ext 200 or PSTN</text>
+  <path d="M320 190 H480" stroke="#148A96" stroke-width="6" stroke-linecap="round"/>
+  <path d="M320 230 H480" stroke="#0B6E6D" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="178" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="12">AUDIO OUT</text>
+  <text x="400" y="258" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="12">AUDIO IN</text>
+  <text x="400" y="360" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">Confirm hold, transfer, and caller ID before you leave the room.</text>
+</svg>

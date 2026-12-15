@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">DNS and NTP path for a collaboration device</title>
+  <desc id="d">Room device queries DNS on port 53 and NTP on port 123, then reaches Webex.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">DNS · NTP · proxy exceptions</text>
+  <rect x="56" y="100" width="180" height="160" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="146" y="140" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Endpoint</text>
+  <text x="146" y="168" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">Room Kit / MTR</text>
+  <text x="146" y="214" text-anchor="middle" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">clock must be right</text>
+  <rect x="310" y="88" width="180" height="88" rx="14" fill="#fff" stroke="#D5DEE7"/>
+  <text x="400" y="124" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">DNS :53</text>
+  <text x="400" y="148" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">*.webex.com / M365</text>
+  <rect x="310" y="204" width="180" height="88" rx="14" fill="#fff" stroke="#D5DEE7"/>
+  <text x="400" y="240" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">NTP :123</text>
+  <text x="400" y="264" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">or activation.webex.com</text>
+  <rect x="564" y="120" width="180" height="140" rx="16" fill="#0B1F33"/>
+  <text x="654" y="180" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Cloud login</text>
+  <text x="654" y="208" text-anchor="middle" fill="#C9D6E2" font-family="Segoe UI, sans-serif" font-size="13">TLS must not break</text>
+  <path d="M236 160 H310" stroke="#0B6E6D" stroke-width="3" fill="none"/>
+  <path d="M236 210 H310" stroke="#148A96" stroke-width="3" fill="none"/>
+  <path d="M490 132 H564" stroke="#0B6E6D" stroke-width="3" fill="none"/>
+  <path d="M490 248 H564" stroke="#148A96" stroke-width="3" fill="none"/>
+  <rect x="56" y="332" width="688" height="72" rx="12" fill="#fff" stroke="#D5DEE7"/>
+  <text x="400" y="362" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="15">Bypass SSL inspection for collaboration domains.</text>
+  <text x="400" y="386" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">Wrong time is the most common activation failure.</text>
+</svg>

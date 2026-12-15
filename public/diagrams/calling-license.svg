@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Assign a calling license to the workspace</title>
+  <desc id="d">Choose Webex Calling professional or common area, or a Teams Rooms license.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Calling license</text>
+  <rect x="56" y="100" width="328" height="240" rx="16" fill="#fff" stroke="#0B6E6D" stroke-width="2"/>
+  <text x="84" y="148" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">RECOMMENDED FOR ROOMS</text>
+  <text x="84" y="186" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Common area</text>
+  <text x="84" y="220" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="15">Shared workspace. PSTN on the room number.</text>
+  <text x="84" y="248" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="15">No personal voicemail.</text>
+  <rect x="416" y="100" width="328" height="240" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="444" y="148" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">WHEN THE ROOM NEEDS MORE</text>
+  <text x="444" y="186" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Professional</text>
+  <text x="444" y="220" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="15">Hunt groups, voicemail, extra features.</text>
+  <text x="444" y="248" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="15">Use for staffed reception rooms.</text>
+</svg>

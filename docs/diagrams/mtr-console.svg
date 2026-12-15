@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Microsoft Teams Rooms console</title>
+  <desc id="d">Choose Microsoft Teams Rooms on the device, then set a local admin password.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Platform choice</text>
+  <rect x="70" y="100" width="300" height="230" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="220" y="160" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">CISCO WEBEX</text>
+  <text x="220" y="200" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">Room OS</text>
+  <text x="220" y="232" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Control Hub registration</text>
+  <rect x="430" y="100" width="300" height="230" rx="16" fill="#fff" stroke="#0B6E6D" stroke-width="2"/>
+  <rect x="454" y="124" width="252" height="28" rx="8" fill="#0B6E6D"/>
+  <text x="580" y="143" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">THIS TRACK</text>
+  <text x="580" y="200" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">Teams Rooms</text>
+  <text x="580" y="232" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Resource account sign-in</text>
+  <text x="580" y="288" text-anchor="middle" fill="#0B6E6D" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Select</text>
+</svg>

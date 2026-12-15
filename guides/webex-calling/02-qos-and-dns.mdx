@@ -1,0 +1,14 @@
+---
+id: wxc-qos-dns
+track: webex-calling
+stage: network-prep
+title: Set DNS, NTP, and QoS
+order: 2
+image: /diagrams/dns-ntp.svg
+reference: https://help.webex.com/en-us/article/WBX000028782
+referenceLabel: Ports, DNS, and NTP
+---
+
+MPP phones and Room devices need working DNS and NTP or registration will flap.
+
+Mark audio EF and signaling CS3 if the LAN supports it. Keep DHCP option 150/66 unused unless you still have on-prem CUCM.

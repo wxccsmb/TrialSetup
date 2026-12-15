@@ -1,0 +1,18 @@
+---
+id: room-os-open-ports
+track: room-os
+stage: network-prep
+title: Open Webex ports
+order: 1
+image: /diagrams/network-ports.svg
+video: https://www.youtube.com/watch?v=gaFvqx25edc
+reference: https://help.webex.com/en-us/article/WBX000028782
+referenceLabel: Webex network requirements
+---
+
+Allow **outbound TCP 443** to Webex. Media uses **UDP 5004 and 9000**. TCP 5004 is the fallback.
+
+Do this on the room VLAN before you power the Room Kit.
+
+- Signaling: `*.webex.com`, `*.wbx2.com`, `*.ciscospark.com`
+- No inbound ports required

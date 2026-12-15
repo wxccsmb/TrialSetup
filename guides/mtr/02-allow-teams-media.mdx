@@ -1,0 +1,16 @@
+---
+id: mtr-teams-media
+track: mtr
+stage: network-prep
+title: Allow Teams media
+order: 2
+image: /diagrams/media-path.svg
+reference: https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges
+referenceLabel: Microsoft 365 URLs and IPs
+---
+
+Teams media is UDP-first. Blocking it forces TCP and the room will look “connected” with poor video.
+
+- Allow STUN/TURN as documented for your tenant
+- Keep the room off guest isolation
+- If you use a proxy, bypass Teams media

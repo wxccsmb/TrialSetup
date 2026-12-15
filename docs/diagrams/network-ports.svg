@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Room device behind a firewall to Webex cloud</title>
+  <desc id="d">Outbound TCP 443 and UDP 5004/9000 from a Room Kit through a firewall to Webex.</desc>
+  <rect width="800" height="450" fill="#EEF2F6"/>
+  <rect x="0" y="0" width="800" height="48" fill="#0B1F33"/>
+  <text x="24" y="31" fill="#fff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Network Prep · outbound only</text>
+  <rect x="48" y="96" width="200" height="220" rx="16" fill="#fff" stroke="#D5DEE7"/>
+  <text x="148" y="132" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Room Kit</text>
+  <rect x="88" y="152" width="120" height="72" rx="8" fill="#0B1F33"/>
+  <circle cx="148" cy="178" r="16" fill="#0B6E6D"/>
+  <rect x="108" y="202" width="80" height="8" rx="4" fill="#148A96"/>
+  <text x="148" y="252" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">Room VLAN</text>
+  <text x="148" y="274" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="13">DHCP + DNS</text>
+  <rect x="300" y="140" width="160" height="132" rx="16" fill="#fff" stroke="#0B6E6D" stroke-width="2"/>
+  <text x="380" y="178" text-anchor="middle" fill="#085554" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Firewall</text>
+  <text x="380" y="206" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="13">TCP 443 →</text>
+  <text x="380" y="228" text-anchor="middle" fill="#12263A" font-family="Segoe UI, sans-serif" font-size="13">UDP 5004 / 9000 →</text>
+  <text x="380" y="250" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="12">no inbound required</text>
+  <rect x="536" y="96" width="216" height="220" rx="16" fill="#0B1F33"/>
+  <text x="644" y="148" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Webex cloud</text>
+  <circle cx="600" cy="200" r="18" fill="#0B6E6D"/>
+  <circle cx="644" cy="200" r="18" fill="#148A96"/>
+  <circle cx="688" cy="200" r="18" fill="#5BA8A7"/>
+  <text x="644" y="250" text-anchor="middle" fill="#C9D6E2" font-family="Segoe UI, sans-serif" font-size="13">*.webex.com</text>
+  <line x1="248" y1="206" x2="300" y2="206" stroke="#0B6E6D" stroke-width="3"/>
+  <line x1="460" y1="206" x2="536" y2="206" stroke="#0B6E6D" stroke-width="3"/>
+  <text x="400" y="400" text-anchor="middle" fill="#4D5D6D" font-family="Segoe UI, sans-serif" font-size="14">Open the ports on the room VLAN before you power the device.</text>
+</svg>

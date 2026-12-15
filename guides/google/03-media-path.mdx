@@ -1,0 +1,14 @@
+---
+id: google-media
+track: google
+stage: network-prep
+title: Allow Meet media
+order: 3
+image: /diagrams/media-path.svg
+reference: https://support.google.com/a/answer/7582940
+referenceLabel: Meet media ports
+---
+
+UDP-first. Forced TCP makes the room look online with poor video.
+
+Keep the device on a dedicated room VLAN, not guest isolation.

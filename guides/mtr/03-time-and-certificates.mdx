@@ -1,0 +1,16 @@
+---
+id: mtr-time-certs
+track: mtr
+stage: network-prep
+title: Check time and certificates
+order: 3
+image: /diagrams/dns-ntp.svg
+reference: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-security
+referenceLabel: Teams Rooms security
+---
+
+Modern auth fails when the clock is wrong or SSL inspection breaks Microsoft login.
+
+Sync NTP. Trust only your enterprise roots if you inspect TLS — or exclude login.microsoftonline.com.
+
+Confirm DNS for `login.microsoftonline.com` and `*.teams.microsoft.com`.

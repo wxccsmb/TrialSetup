@@ -1,0 +1,16 @@
+---
+id: room-os-dns-ntp
+track: room-os
+stage: network-prep
+title: Confirm DNS and NTP
+order: 2
+image: /diagrams/dns-ntp.svg
+reference: https://help.webex.com/en-us/article/WBX000028782
+referenceLabel: DNS and NTP for Webex
+---
+
+The device must resolve Webex hostnames and keep accurate time.
+
+- DNS: UDP/TCP **53** to your recursive resolvers
+- NTP: UDP **123**, or let the device reach `activation.webex.com`
+- Bypass SSL inspection for Webex domains if a proxy is in path

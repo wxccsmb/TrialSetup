@@ -1,0 +1,14 @@
+---
+id: google-network
+track: google
+stage: network-prep
+title: Open Meet hardware ports
+order: 1
+image: /diagrams/network-ports.svg
+reference: https://support.google.com/a/answer/7582940
+referenceLabel: Google Meet network requirements
+---
+
+Allow outbound **TCP 443** and Meet media UDP (**19302–19309** and related STUN/TURN ranges) from the room VLAN.
+
+Do this before you enroll the Chromebox, Series One, or Cisco device in Google Meet mode.

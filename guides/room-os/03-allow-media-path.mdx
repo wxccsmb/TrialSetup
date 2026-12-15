@@ -1,0 +1,16 @@
+---
+id: room-os-media-path
+track: room-os
+stage: network-prep
+title: Allow the media path
+order: 3
+image: /diagrams/media-path.svg
+reference: https://help.webex.com/en-us/article/WBX000028782
+referenceLabel: Webex media subnets
+---
+
+Calls fail with one-way audio when media is blocked even if Control Hub looks healthy.
+
+- Prefer UDP for SRTP
+- Do not hairpin media through a guest Wi-Fi VLAN
+- QoS: DSCP EF for audio, AF41 for video if your LAN marks it

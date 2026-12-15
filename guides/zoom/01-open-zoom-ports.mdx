@@ -1,0 +1,17 @@
+---
+id: zoom-open-ports
+track: zoom
+stage: network-prep
+title: Open Zoom Rooms ports
+order: 1
+image: /diagrams/network-ports.svg
+reference: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063700
+referenceLabel: Zoom network firewall settings
+---
+
+Allow outbound **TCP 443** and Zoom media UDP (typically **8801–8810**) from the room VLAN.
+
+Do this before you power the Zoom Rooms appliance or put a Cisco codec in Zoom mode.
+
+- No inbound ports required
+- Keep the room off guest Wi-Fi isolation

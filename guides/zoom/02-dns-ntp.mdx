@@ -1,0 +1,16 @@
+---
+id: zoom-dns-ntp
+track: zoom
+stage: network-prep
+title: Confirm DNS and time
+order: 2
+image: /diagrams/dns-ntp.svg
+reference: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063700
+referenceLabel: Zoom network requirements
+---
+
+The controller must resolve `*.zoom.us` and keep accurate time or pairing fails.
+
+- DNS: UDP/TCP **53**
+- NTP: UDP **123**
+- Bypass SSL inspection for Zoom domains
