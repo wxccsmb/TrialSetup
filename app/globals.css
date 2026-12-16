@@ -75,17 +75,35 @@ body {
 
 .step-prose p + p,
 .step-prose ul + p,
-.step-prose p + ul {
+.step-prose ol + p,
+.step-prose p + ul,
+.step-prose p + ol,
+.step-prose h3 + p,
+.step-prose h3 + ol,
+.step-prose h3 + ul {
   margin-top: 0.75rem;
 }
 
-.step-prose ul {
+.step-prose h3 {
+  margin-top: 1.15rem;
+  color: var(--navy);
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.step-prose h3:first-child {
+  margin-top: 0;
+}
+
+.step-prose ul,
+.step-prose ol {
   margin: 0.5rem 0 0;
-  padding-left: 1.15rem;
+  padding-left: 1.25rem;
 }
 
 .step-prose li + li {
-  margin-top: 0.35rem;
+  margin-top: 0.45rem;
 }
 
 .step-prose strong {

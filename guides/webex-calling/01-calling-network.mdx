@@ -2,19 +2,26 @@
 id: wxc-network
 track: webex-calling
 stage: network-prep
-title: Allow Webex Calling on the firewall
+title: "Webex Calling: Network Quick-Start"
 order: 1
 image: /diagrams/network-ports.svg
 reference: https://help.webex.com/en-us/article/b2exve/Port-Reference-Information-for-Webex-Calling
-referenceLabel: Port reference for Webex Calling
+referenceLabel: Port Reference Information for Webex Calling
 ---
 
-Configure the firewall so devices, apps, and internet-facing services can reach **Webex Calling** and **Webex Aware**: supported cloud services, domain names, IP addresses, ports, and protocols.
+### Summary
 
-In that article, allow the URLs and domains under **Domains and URLs for Webex Calling Services**, and the IP subnets, ports, and protocols under **IP Subnets for Webex Calling Services**. Those tables cover signaling, media, NTP, and CScan. Do this on the phone VLAN before you plug in devices.
+All Webex Calling traffic is outbound only—no inbound firewall rules or port forwarding are required.
 
-If this trial also uses **Webex Meetings**, **Messaging**, **Attendant Console**, or **Edge Connect**, allow the subnets, domains, and URLs in:
+### Critical Network Essentials
 
-- [Network requirements for Webex Services](https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services#id_134135)
-- [Webex Edge Connect](https://help.webex.com/en-us/n68tcpb/)
-- [Get started with the Attendant Console](https://help.webex.com/en-us/article/4xgekbb/Get-started-with-the-Attendant-Console#task-template_d6c80579-5aa2-42e6-9f0e-0bc1311f040d)
+1. **Bandwidth Sizing:** Budget 100 kbps (0.1 Mbps) symmetric bandwidth per concurrent audio call stream.
+2. **Firewall, Domains & IP Subnets (Outbound Only):** Allow outbound access to destinations in [Domains and URLs for Webex Calling Services](https://help.webex.com/en-us/article/b2exve/Port-Reference-Information-for-Webex-Calling) and [IP Subnets for Webex Calling Services](https://help.webex.com/en-us/article/b2exve/Port-Reference-Information-for-Webex-Calling). Used for SIP signaling, media, NTP, and CScan.
+3. **Disable SIP ALG (Mandatory):** Turn OFF SIP ALG / SIP Inspection on the edge firewall or router. Leaving it on corrupts encrypted signaling and causes one-way audio, silent calls, or dropped sessions.
+4. **NAT / PAT Source Port Translation:** When multiple devices share one public IP, dynamically translate overlapping local source ports (5060–5280) to unique public ports to prevent registration collisions.
+5. **Proxy Configuration:** If using a proxy, [Supported Proxy Options, Configuration & Authentication Types](https://help.webex.com/en-us/article/b2exve/Port-Reference-Information-for-Webex-Calling).
+
+### Official
+
+- [Port Reference Information for Webex Calling](https://help.webex.com/en-us/article/b2exve/Port-Reference-Information-for-Webex-Calling)
+- [Audio Specifications for Webex Calling](https://help.webex.com/en-us/article/gm3pa0/Audio-specifications-for-Webex-Calling)
