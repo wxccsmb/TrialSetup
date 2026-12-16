@@ -2,19 +2,19 @@
 id: wxc-network
 track: webex-calling
 stage: network-prep
-title: Open Webex Calling ports
+title: Allow Webex Calling on the firewall
 order: 1
 image: /diagrams/network-ports.svg
-reference: https://help.webex.com/en-us/article/b2exve
+reference: https://help.webex.com/en-us/article/b2exve/Port-Reference-Information-for-Webex-Calling
 referenceLabel: Port reference for Webex Calling
 ---
 
-Open these **outbound** ports on the VLAN where trial phones and the Webex App sit. Do this before you plug in a phone or sign in to the app.
+Configure the firewall so devices, apps, and internet-facing services can reach **Webex Calling** and **Webex Aware**: supported cloud services, domain names, IP addresses, ports, and protocols.
 
-- **TCP 443** — Control Hub, sign-in, and device registration
-- **UDP 5004** — Calling media
-- **UDP 9000** — Calling media
-- **UDP 8500–8699** — Webex App media
-- **UDP 19560–65535** — Calling media to the cloud
+In that article, allow the URLs and domains under **Domains and URLs for Webex Calling Services**, and the IP subnets, ports, and protocols under **IP Subnets for Webex Calling Services**. Those tables cover signaling, media, NTP, and CScan. Do this on the phone VLAN before you plug in devices.
 
-You do not need inbound ports. Do not send trial phones through a VPN. They need a direct path to the internet.
+If this trial also uses **Webex Meetings**, **Messaging**, **Attendant Console**, or **Edge Connect**, allow the subnets, domains, and URLs in:
+
+- [Network requirements for Webex Services](https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services#id_134135)
+- [Webex Edge Connect](https://help.webex.com/en-us/n68tcpb/)
+- [Get started with the Attendant Console](https://help.webex.com/en-us/article/4xgekbb/Get-started-with-the-Attendant-Console#task-template_d6c80579-5aa2-42e6-9f0e-0bc1311f040d)
